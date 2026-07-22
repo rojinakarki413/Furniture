@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* NAVBAR */
+
+header{
+    width:100%;
+    background:#fff;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+
+.nav-container{
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo h2{
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:45px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#B88E2F;
+}
+
+.icons{
+    display:flex;
+    gap:25px;
+    font-size:20px;
+}
+
+.icons i{
+    cursor:pointer;
+}
+
+.icons i:hover{
+    color:#B88E2F;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    padding-right:10%;
+}
+
+.hero-content{
+
+    width:550px;
+
+    background:#FFF3E3;
+
+    padding:60px;
+
+    border-radius:10px;
+}
+
+.hero-content span{
+
+    letter-spacing:3px;
+
+    font-weight:600;
+}
+
+.hero-content h1{
+
+    margin:15px 0;
+
+    font-size:52px;
+
+    line-height:1.2;
+
+    color:#B88E2F;
+}
+
+.hero-content p{
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+}
+
+.btn{
+
+    text-decoration:none;
+
+    background:#B88E2F;
+
+    color:white;
+
+    padding:18px 45px;
+
+    display:inline-block;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn:hover{
+
+    background:#9f7724;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero{
+
+justify-content:center;
+
+padding:30px;
+
+}
+
+.hero-content{
+
+width:100%;
+
+padding:40px;
+
+}
+
+.hero-content h1{
+
+font-size:38px;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+}
